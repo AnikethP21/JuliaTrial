@@ -7,4 +7,4 @@ side_a = 3.0
 side_b = 4.0
 result = calculate_hypotenuse(side_a, side_b)
 
-println("The hypotenuse of a triangle with sides $side_a and $side_b is $result")
+println("The hypotenuse of a triangle with sides $side_a and $side_b is $result.")
